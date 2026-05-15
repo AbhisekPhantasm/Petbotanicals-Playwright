@@ -1,0 +1,12 @@
+node_modules/
+test-results/
+screenshots/
+allure-results/
+allure-report/
+playwright-report/
+.env
+*.log
+dom_dump.txt
+dom_dump_utf8.txt
+home.html
+dom.html
